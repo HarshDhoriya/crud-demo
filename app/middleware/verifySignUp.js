@@ -46,7 +46,7 @@ checkRolesExisted = (req, res, next) => {
     }
   }
   
-  next();
+  next(); 
 };
 
 const verifySignUp = {
